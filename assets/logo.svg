@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x2="0.35" y2="1">
+      <stop stop-color="#61caff"/>
+      <stop offset=".52" stop-color="#2879fa"/>
+      <stop offset="1" stop-color="#183eb5"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="#d4eaff"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#00ddff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00bce3" stop-opacity=".72"/>
+    </linearGradient>
+    <path id="page" d="M344 202H592L754 364V756Q754 822 688 822H344Q278 822 278 756V268Q278 202 344 202Z"/>
+  </defs>
+  <rect x="100" y="114" width="824" height="824" rx="190" fill="#082268" opacity=".14"/>
+  <rect x="100" y="100" width="824" height="824" rx="190" fill="url(#tile)"/>
+  <use xlink:href="#page" y="20" fill="#0a378c" opacity=".33"/>
+  <use xlink:href="#page" fill="url(#paper)"/>
+  <path d="M592 202V327Q592 378 643 378H754V364Z" fill="#9fbeeb"/>
+  <path d="M592 202V312Q592 364 644 364H754Z" fill="#c5e4ff"/>
+  <path d="M370 350H480M370 458H652M370 690H564" fill="none" stroke="#3069d4" stroke-width="46" stroke-linecap="round"/>
+  <path d="M278 422H754V579H278Z" fill="url(#light)"/>
+  <path d="M215 580H809" stroke="#0075bf" stroke-width="56" stroke-linecap="round"/>
+  <path d="M215 576H809" stroke="#5afff3" stroke-width="38" stroke-linecap="round"/>
+  <path d="M215 573H809" stroke="white" stroke-width="14" stroke-linecap="round"/>
+</svg>

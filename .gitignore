@@ -1,0 +1,103 @@
+# Python bytecode and native extension artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.so.*
+
+# Local environments (create real environments outside this shared folder)
+.venv/
+venv/
+env/
+.conda/
+
+# Test, analysis, coverage, and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# Packaging and build outputs
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# Local documentation, development launchers, tests and PDF files
+/docs/
+/AGENTS.md
+/scripts/start-mac.command
+/scripts/start-windows.bat
+/tests/test_launchers.py
+/data/
+/outputs/
+
+# Runtime scratch data and downloaded models/binaries
+/tmp/
+/temp/
+/runs/
+/cache/
+/models/
+# Public AI runtime assets. Demo media and local notes remain ignored.
+/tools/*
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.dylib
+*.dll
+*.exe
+*.app/
+*.dmg
+
+!/tools/
+!/tools/realesrgan-manifest.json
+/tools/README.md
+/tools/.last-evidence-path
+/tools/realesrgan-ncnn-vulkan-20220424-macos/README_macos.md
+/tools/realesrgan-ncnn-vulkan-20220424-macos/input.jpg
+/tools/realesrgan-ncnn-vulkan-20220424-macos/input2.jpg
+/tools/realesrgan-ncnn-vulkan-20220424-macos/onepiece_demo.mp4
+/tools/realesrgan-ncnn-vulkan-20220424-windows/README_windows.md
+/tools/realesrgan-ncnn-vulkan-20220424-windows/input.jpg
+/tools/realesrgan-ncnn-vulkan-20220424-windows/input2.jpg
+/tools/realesrgan-ncnn-vulkan-20220424-windows/onepiece_demo.mp4
+
+# Local secrets and editor state
+.env
+.env.*
+!.env.example
+!.env.template
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+
+# OS metadata
+.DS_Store
+.AppleDouble/
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Syncthing metadata and local assistant history (not sync configuration changes)
+/.stfolder/
+/.stignore
+/.stversions/
+/.workbuddy/
+/.agents/
+# Keep sync-conflict copies visible so they can be investigated explicitly.
